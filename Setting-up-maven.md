@@ -10,11 +10,9 @@ To add Modules to your maven add this repo inside repositories
 Then add this dependency inside dependencies
 
 `
-
 <dependency>
     <groupId>com.github.AtomIsHere</groupId>
     <artifactId>Modules</artifactId>
     <version>-SNAPSHOT</version>
 </dependency>
-
 `
