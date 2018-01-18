@@ -1,4 +1,4 @@
-To add Modules to your maven add this repo inside <repositories>
+To add Modules to your maven add this repo inside repositories
 `
 
 <repository>
@@ -7,7 +7,7 @@ To add Modules to your maven add this repo inside <repositories>
 </repository>
 
 `
-Then add this dependency inside <dependencies>
+Then add this dependency inside dependencies
 `
 
 <dependency>
