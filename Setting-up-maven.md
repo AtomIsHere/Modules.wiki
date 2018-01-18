@@ -1,16 +1,14 @@
 To add Modules to your maven add this repo inside <repositories>
-`
-<repository>
+`<repository>
     <id>jitpack.io</id>
     <url>https://jitpack.io</url>
-</repository>
-`
+</repository>`
+
 
 Then add this dependency inside <dependencies>
-`
-<dependency>
+
+`<dependency>
     <groupId>com.github.AtomIsHere</groupId>
     <artifactId>Modules</artifactId>
     <version>-SNAPSHOT</version>
-</dependency>
-`
+</dependency>`
