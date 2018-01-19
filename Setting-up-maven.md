@@ -13,6 +13,6 @@ Then add this dependency inside dependencies
 <dependency>
     <groupId>com.github.AtomIsHere</groupId>
     <artifactId>Modules</artifactId>
-    <version>-SNAPSHOT</version>
+    <version>fee690b9a5</version>
 </dependency>
 ```
